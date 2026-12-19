@@ -1,0 +1,27 @@
+{
+ "a": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:200:2:3",
+ "b": "azgz-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:2:3",
+ "games": 18,
+ "wins_a": 9,
+ "win_rate_a": 0.5,
+ "ci95": [
+  0.2903070395897999,
+  0.7096929604102
+ ],
+ "seconds": 25.519922971725464,
+ "chunks": [
+  {
+   "a": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:200:2:3",
+   "b": "azgz-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:2:3",
+   "games": 18,
+   "wins_a": 9,
+   "win_rate_a": 0.5,
+   "ci95": [
+    0.2903070395897999,
+    0.7096929604102
+   ],
+   "seat0": 0.4444444444444444,
+   "seconds": 25.0
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+  "roster": [
+    "random",
+    "az:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt",
+    "az:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt",
+    "az-search:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt:200:4",
+    "az-search:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt:200:4",
+    "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4"
+  ],
+  "games_base": 200,
+  "seed0": 0,
+  "seconds": 734.0,
+  "pairs": [
+    {
+      "a": "random",
+      "b": "az:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt",
+      "games": 200,
+      "wins_a": 6,
+      "win_rate_a": 0.03,
+      "ci95": [
+        0.013820125830748327,
+        0.06389511973247333
+      ],
+      "seat0": 0.51,
+      "seconds": 1.6
+    },
+    {
+      "a": "random",
+      "b": "az:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt",
+      "games": 200,
+      "wins_a": 9,
+      "win_rate_a": 0.045,
+      "ci95": [
+        0.023852271724704166,
+        0.08329759366096785
+      ],
+      "seat0": 0.495,
+      "seconds": 1.7
+    },
+    {
+      "a": "az:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt",
+      "b": "az:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt",
+      "games": 200,
+      "wins_a": 158,
+      "win_rate_a": 0.79,
+      "ci95": [
+        0.7283526118460081,
+        0.8407167047213658
+      ],
+      "seat0": 0.51,
+      "seconds": 5.2
+    },
+    {
+      "a": "random",
+      "b": "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4",
+      "games": 200,
+      "wins_a": 0,
+      "win_rate_a": 0.0,
+      "ci95": [
+        0.0,
+        0.018846005918320894
+      ],
+      "seat0": 0.5,
+      "seconds": 209.5
+    },
+    {
+      "a": "random",
+      "b": "az-search:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt:200:4",
+      "games": 200,
+      "wins_a": 0,
+      "win_rate_a": 0.0,
+      "ci95": [
+        0.0,
+        0.018846005918320894
+      ],
+      "seat0": 0.5,
+      "seconds": 225.7
+    },
+    {
+      "a": "random",
+      "b": "az-search:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt:200:4",
+      "games": 200,
+      "wins_a": 2,
+      "win_rate_a": 0.01,
+      "ci95": [
+        0.0027466006037749346,
+        0.03572248519617954
+      ],
+      "seat0": 0.51,
+      "seconds": 237.1
+    },
+    {
+      "a": "az:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt",
+      "b": "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4",
+      "games": 200,
+      "wins_a": 10,
+      "win_rate_a": 0.05,
+      "ci95": [
+        0.027382349028644986,
+        0.08957905629784384
+      ],
+      "seat0": 0.49,
+      "seconds": 374.3
+    },
+    {
+      "a": "az:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt",
+      "b": "az-search:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt:200:4",
+      "games": 200,
+      "wins_a": 58,
+      "win_rate_a": 0.29,
+      "ci95": [
+        0.2315392689125782,
+        0.3563760535731166
+      ],
+      "seat0": 0.57,
+      "seconds": 404.9
+    },
+    {
+      "a": "az:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt",
+      "b": "az-search:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt:200:4",
+      "games": 200,
+      "wins_a": 8,
+      "win_rate_a": 0.04,
+      "ci95": [
+        0.02040538715065641,
+        0.07693293829419882
+      ],
+      "seat0": 0.49,
+      "seconds": 406.5
+    },
+    {
+      "a": "az:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt",
+      "b": "az-search:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt:200:4",
+      "games": 200,
+      "wins_a": 100,
+      "win_rate_a": 0.5,
+      "ci95": [
+        0.43135962209034523,
+        0.5686403779096547
+      ],
+      "seat0": 0.51,
+      "seconds": 445.1
+    },
+    {
+      "a": "az:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt",
+      "b": "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4",
+      "games": 200,
+      "wins_a": 32,
+      "win_rate_a": 0.16,
+      "ci95": [
+        0.11567342208544587,
+        0.2171418619390124
+      ],
+      "seat0": 0.49,
+      "seconds": 492.0
+    },
+    {
+      "a": "az:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt",
+      "b": "az-search:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt:200:4",
+      "games": 200,
+      "wins_a": 36,
+      "win_rate_a": 0.18,
+      "ci95": [
+        0.13294550662534108,
+        0.2391159371623843
+      ],
+      "seat0": 0.55,
+      "seconds": 516.8
+    },
+    {
+      "a": "az-search:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt:200:4",
+      "b": "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4",
+      "games": 200,
+      "wins_a": 13,
+      "win_rate_a": 0.065,
+      "ci95": [
+        0.03837598764975976,
+        0.10802003749917945
+      ],
+      "seat0": 0.485,
+      "seconds": 414.4
+    },
+    {
+      "a": "az-search:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt:200:4",
+      "b": "az-search:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt:200:4",
+      "games": 200,
+      "wins_a": 167,
+      "win_rate_a": 0.835,
+      "ci95": [
+        0.7773410172613647,
+        0.8800321587733603
+      ],
+      "seat0": 0.485,
+      "seconds": 444.2
+    },
+    {
+      "a": "az-search:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt:200:4",
+      "b": "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4",
+      "games": 200,
+      "wins_a": 85,
+      "win_rate_a": 0.425,
+      "ci95": [
+        0.35853495209243025,
+        0.4942919487953179
+      ],
+      "seat0": 0.545,
+      "seconds": 507.6
+    }
+  ],
+  "avg_win_rate": {
+    "random": 0.016999999999999998,
+    "az:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt": 0.52,
+    "az:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt": 0.309,
+    "az-search:experiments/048-lambda-from-scratch/L25/ckpt_iter210.pt:200:4": 0.808,
+    "az-search:experiments/048-lambda-from-scratch/L60/ckpt_iter280.pt:200:4": 0.48600000000000004,
+    "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4": 0.86
+  }
+}

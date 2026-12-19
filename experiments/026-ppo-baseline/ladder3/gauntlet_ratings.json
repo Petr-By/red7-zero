@@ -1,0 +1,37 @@
+{
+  "random": {
+    "rating": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "greedy": {
+    "rating": 69.12723037585857,
+    "lo": 55.178686076838886,
+    "hi": 84.34606927741504
+  },
+  "fair:800:5:value": {
+    "rating": 514.9479629835578,
+    "lo": 486.75900946121817,
+    "hi": 549.8340259897708
+  },
+  "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4": {
+    "rating": 589.3815189518341,
+    "lo": 559.1062247958836,
+    "hi": 624.5536584061487
+  },
+  "az-raw:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt": {
+    "rating": 486.27584981974354,
+    "lo": 458.8365168906413,
+    "hi": 522.3000458974209
+  },
+  "ppo:experiments/026-ppo-baseline/run_seed0_kl015/ckpt_iter975.pt": {
+    "rating": 479.0269066351059,
+    "lo": 453.1097847505271,
+    "hi": 509.41109618328926
+  },
+  "ppo:experiments/026-ppo-baseline/run_seed0_kl015/ckpt_iter1300.pt": {
+    "rating": 491.8228369914086,
+    "lo": 464.07221731970264,
+    "hi": 525.1250564493828
+  }
+}

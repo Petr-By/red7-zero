@@ -1,0 +1,1 @@
+new=experiments/035-out-of-play-inputs/net/ckpt_iter270.pt old=experiments/029-full-rules-first-agents/az/ckpt_iter360.pt

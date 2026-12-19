@@ -1,0 +1,121 @@
+{
+  "net": "experiments/008-fast-replay/seed0/ckpt_iter060.pt",
+  "positions": 1500,
+  "games": 40,
+  "teacher_sims": 3200,
+  "seconds": 145,
+  "by_phase": {
+    "all": {
+      "n": 1500,
+      "net_raw": {
+        "top1": 0.24133333333333334,
+        "regret": 0.10239785246968736
+      },
+      "net_search200": {
+        "top1": 0.25733333333333336,
+        "regret": 0.09489469540347938
+      },
+      "tree_search200": {
+        "top1": 0.2946666666666667,
+        "regret": 0.06939038893138877
+      },
+      "teacher2": {
+        "top1": 0.47,
+        "regret": 0.03783804920984861
+      },
+      "random": {
+        "top1": 0.116,
+        "regret": 0.1649332357547395
+      },
+      "value": {
+        "spearman_net_vs_teacher": 0.6949560884249282,
+        "auc_net_value_vs_winner": 0.5755718758166797,
+        "auc_teacher_value_vs_winner": 0.632410118561897
+      }
+    },
+    "early (hand>=6)": {
+      "n": 718,
+      "net_raw": {
+        "top1": 0.14206128133704735,
+        "regret": 0.09849713493734308
+      },
+      "net_search200": {
+        "top1": 0.1532033426183844,
+        "regret": 0.09642398335252025
+      },
+      "tree_search200": {
+        "top1": 0.13649025069637882,
+        "regret": 0.07960705759418123
+      },
+      "teacher2": {
+        "top1": 0.31754874651810583,
+        "regret": 0.04267117289693511
+      },
+      "random": {
+        "top1": 0.057103064066852366,
+        "regret": 0.13357348425513751
+      },
+      "value": {
+        "spearman_net_vs_teacher": 0.7562943421218932,
+        "auc_net_value_vs_winner": 0.5406317651714425,
+        "auc_teacher_value_vs_winner": 0.5898647547661724
+      }
+    },
+    "mid (hand 4-5)": {
+      "n": 472,
+      "net_raw": {
+        "top1": 0.2542372881355932,
+        "regret": 0.10367871860022357
+      },
+      "net_search200": {
+        "top1": 0.2627118644067797,
+        "regret": 0.09651890167029133
+      },
+      "tree_search200": {
+        "top1": 0.2923728813559322,
+        "regret": 0.07415970113228665
+      },
+      "teacher2": {
+        "top1": 0.5296610169491526,
+        "regret": 0.03955958809374531
+      },
+      "random": {
+        "top1": 0.09957627118644068,
+        "regret": 0.18040900100029617
+      },
+      "value": {
+        "spearman_net_vs_teacher": 0.684194591727437,
+        "auc_net_value_vs_winner": 0.6218507012408642,
+        "auc_teacher_value_vs_winner": 0.6797277641101155
+      }
+    },
+    "late (hand<=3)": {
+      "n": 310,
+      "net_raw": {
+        "top1": 0.45161290322580644,
+        "regret": 0.10948219561359086
+      },
+      "net_search200": {
+        "top1": 0.49032258064516127,
+        "regret": 0.08887968216042583
+      },
+      "tree_search200": {
+        "top1": 0.6645161290322581,
+        "regret": 0.03846560358071529
+      },
+      "teacher2": {
+        "top1": 0.7322580645161291,
+        "regret": 0.024022729337179735
+      },
+      "random": {
+        "top1": 0.27741935483870966,
+        "regret": 0.21400336601542164
+      },
+      "value": {
+        "spearman_net_vs_teacher": 0.6226137763173664,
+        "auc_net_value_vs_winner": 0.585821983422883,
+        "auc_teacher_value_vs_winner": 0.6600024990628515
+      }
+    }
+  }
+}

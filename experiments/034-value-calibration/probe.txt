@@ -1,0 +1,5 @@
+positions 101084, games 600
+held-out squared error vs the value target:
+  all positions                          A (current input) 0.1852   B (+ out-of-play cards) 0.1769   B better by  +4.5% (seeds +5.7%, +4.6%, +3.2%)   [our network: 0.1363]
+  late game (leader >= 25 points)        A (current input) 0.1331   B (+ out-of-play cards) 0.1269   B better by  +4.8% (seeds +9.2%, +5.5%, -0.4%)   [our network: 0.0944]
+  endgame of a round (a hand <= 1 card)  A (current input) 0.1647   B (+ out-of-play cards) 0.1680   B better by  -1.5% (seeds +2.3%, +2.9%, -9.7%)   [our network: 0.1135]

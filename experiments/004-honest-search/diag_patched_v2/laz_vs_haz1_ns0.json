@@ -1,0 +1,16 @@
+{
+  "patched": true,
+  "net_seed": 0,
+  "a": "laz:50",
+  "b": "haz:50:1",
+  "games": 300,
+  "seed0": 0,
+  "wins_a": 174,
+  "win_rate_a": 0.58,
+  "ci95": [
+    0.5234821059002049,
+    0.6344949453001573
+  ],
+  "mean_rounds": 10.17,
+  "seconds": 47.9
+}

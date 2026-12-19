@@ -1,0 +1,52 @@
+{
+  "random": {
+    "rating": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "greedy": {
+    "rating": 78.62232735033268,
+    "lo": 55.29712056103074,
+    "hi": 103.86137206970561
+  },
+  "fair:200:5:value": {
+    "rating": 373.60084129361576,
+    "lo": 346.53953663840565,
+    "hi": 409.94501335544555
+  },
+  "az-honest:experiments/008-fast-replay/seed0/ckpt_iter060.pt:200:4": {
+    "rating": 298.41391899450986,
+    "lo": 266.7561746320635,
+    "hi": 331.7959921149517
+  },
+  "az-honest:experiments/006-scale-search/seed1/ckpt_iter060.pt:200:4": {
+    "rating": 297.7604657757748,
+    "lo": 268.91753277660354,
+    "hi": 330.88931307418943
+  },
+  "az-honest:experiments/013-ablations/lam025/ckpt_iter060.pt:200:4": {
+    "rating": 346.6495391880603,
+    "lo": 317.27304018174766,
+    "hi": 375.3491269678935
+  },
+  "az-honest:experiments/013-ablations/lam025_s1/ckpt_iter060.pt:200:4": {
+    "rating": 327.7393538805779,
+    "lo": 296.4491956341916,
+    "hi": 361.58090802938835
+  },
+  "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4": {
+    "rating": 425.815401776253,
+    "lo": 395.3092774485944,
+    "hi": 456.96564227048367
+  },
+  "az-honest:experiments/008-fast-replay/seed0/ckpt_iter200.pt:200:4": {
+    "rating": 365.6735631073598,
+    "lo": 332.5953105747122,
+    "hi": 399.34565924148586
+  },
+  "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:800:2": {
+    "rating": 417.47708644761826,
+    "lo": 389.2271418560114,
+    "hi": 451.582829277141
+  }
+}

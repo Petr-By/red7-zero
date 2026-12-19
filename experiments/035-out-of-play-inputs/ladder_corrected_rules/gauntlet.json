@@ -1,0 +1,28 @@
+{
+  "roster": [
+    "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4",
+    "az-search:experiments/035-out-of-play-inputs/net/ckpt_iter270.pt:200:4"
+  ],
+  "games_base": 400,
+  "seed0": 0,
+  "seconds": 514.6,
+  "pairs": [
+    {
+      "a": "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4",
+      "b": "az-search:experiments/035-out-of-play-inputs/net/ckpt_iter270.pt:200:4",
+      "games": 400,
+      "wins_a": 191,
+      "win_rate_a": 0.4775,
+      "ci95": [
+        0.4289965818287492,
+        0.5264314869982364
+      ],
+      "seat0": 0.5125,
+      "seconds": 514.1
+    }
+  ],
+  "avg_win_rate": {
+    "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter360.pt:200:4": 0.4775,
+    "az-search:experiments/035-out-of-play-inputs/net/ckpt_iter270.pt:200:4": 0.5225
+  }
+}

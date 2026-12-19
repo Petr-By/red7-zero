@@ -1,0 +1,391 @@
+{
+  "roster": [
+    "random",
+    "greedy",
+    "fair:200:5:value",
+    "fair:800:5:value",
+    "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+    "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+    "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+    "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4"
+  ],
+  "games_base": 120,
+  "seed0": 0,
+  "seconds": 498.0,
+  "pairs": [
+    {
+      "a": "random",
+      "b": "fair:200:5:value",
+      "games": 120,
+      "wins_a": 7,
+      "win_rate_a": 0.058333333333333334,
+      "ci95": [
+        0.02854064663137293,
+        0.1155272594680315
+      ],
+      "seat0": 0.5083333333333333,
+      "seconds": 55.3
+    },
+    {
+      "a": "greedy",
+      "b": "fair:200:5:value",
+      "games": 120,
+      "wins_a": 18,
+      "win_rate_a": 0.15,
+      "ci95": [
+        0.09703734033668816,
+        0.22467684940246252
+      ],
+      "seat0": 0.48333333333333334,
+      "seconds": 63.7
+    },
+    {
+      "a": "random",
+      "b": "fair:800:5:value",
+      "games": 120,
+      "wins_a": 4,
+      "win_rate_a": 0.03333333333333333,
+      "ci95": [
+        0.013037340166920576,
+        0.0825815794852803
+      ],
+      "seat0": 0.5,
+      "seconds": 175.7
+    },
+    {
+      "a": "greedy",
+      "b": "fair:800:5:value",
+      "games": 120,
+      "wins_a": 8,
+      "win_rate_a": 0.06666666666666667,
+      "ci95": [
+        0.03416489747129058,
+        0.12605267077718166
+      ],
+      "seat0": 0.5,
+      "seconds": 176.5
+    },
+    {
+      "a": "fair:200:5:value",
+      "b": "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 51,
+      "win_rate_a": 0.425,
+      "ci95": [
+        0.34022892313997877,
+        0.5144241175184108
+      ],
+      "seat0": 0.5083333333333333,
+      "seconds": 136.6
+    },
+    {
+      "a": "fair:800:5:value",
+      "b": "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 76,
+      "win_rate_a": 0.6333333333333333,
+      "ci95": [
+        0.5442225769899933,
+        0.7141720173950921
+      ],
+      "seat0": 0.43333333333333335,
+      "seconds": 272.8
+    },
+    {
+      "a": "random",
+      "b": "greedy",
+      "games": 600,
+      "wins_a": 252,
+      "win_rate_a": 0.42,
+      "ci95": [
+        0.3811385851784758,
+        0.4598793241540379
+      ],
+      "seat0": 0.5233333333333333,
+      "seconds": 3.0
+    },
+    {
+      "a": "fair:200:5:value",
+      "b": "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 64,
+      "win_rate_a": 0.5333333333333333,
+      "ci95": [
+        0.4444262910579696,
+        0.6201723575383017
+      ],
+      "seat0": 0.45,
+      "seconds": 101.4
+    },
+    {
+      "a": "fair:800:5:value",
+      "b": "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 71,
+      "win_rate_a": 0.5916666666666667,
+      "ci95": [
+        0.5022061864748179,
+        0.6754400971649285
+      ],
+      "seat0": 0.475,
+      "seconds": 281.2
+    },
+    {
+      "a": "random",
+      "b": "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 5,
+      "win_rate_a": 0.041666666666666664,
+      "ci95": [
+        0.017926452505837805,
+        0.0938421292954309
+      ],
+      "seat0": 0.49166666666666664,
+      "seconds": 16.9
+    },
+    {
+      "a": "fair:200:5:value",
+      "b": "fair:800:5:value",
+      "games": 120,
+      "wins_a": 46,
+      "win_rate_a": 0.38333333333333336,
+      "ci95": [
+        0.30124387764148153,
+        0.47266085227156884
+      ],
+      "seat0": 0.45,
+      "seconds": 307.9
+    },
+    {
+      "a": "fair:800:5:value",
+      "b": "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 73,
+      "win_rate_a": 0.6083333333333333,
+      "ci95": [
+        0.5189361630897077,
+        0.6910094448481742
+      ],
+      "seat0": 0.525,
+      "seconds": 309.9
+    },
+    {
+      "a": "random",
+      "b": "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 9,
+      "win_rate_a": 0.075,
+      "ci95": [
+        0.039956662006448734,
+        0.13641056839109136
+      ],
+      "seat0": 0.4583333333333333,
+      "seconds": 19.3
+    },
+    {
+      "a": "random",
+      "b": "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 8,
+      "win_rate_a": 0.06666666666666667,
+      "ci95": [
+        0.03416489747129058,
+        0.12605267077718166
+      ],
+      "seat0": 0.5,
+      "seconds": 43.8
+    },
+    {
+      "a": "fair:200:5:value",
+      "b": "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 48,
+      "win_rate_a": 0.4,
+      "ci95": [
+        0.3167626523940113,
+        0.4894414018171747
+      ],
+      "seat0": 0.5833333333333334,
+      "seconds": 145.6
+    },
+    {
+      "a": "random",
+      "b": "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 10,
+      "win_rate_a": 0.08333333333333333,
+      "ci95": [
+        0.045893154816730314,
+        0.14662373772987763
+      ],
+      "seat0": 0.48333333333333334,
+      "seconds": 47.0
+    },
+    {
+      "a": "fair:800:5:value",
+      "b": "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 62,
+      "win_rate_a": 0.5166666666666667,
+      "ci95": [
+        0.42813421852868033,
+        0.6041651057694554
+      ],
+      "seat0": 0.5833333333333334,
+      "seconds": 331.0
+    },
+    {
+      "a": "greedy",
+      "b": "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 17,
+      "win_rate_a": 0.14166666666666666,
+      "ci95": [
+        0.09036804031591959,
+        0.21519648727416324
+      ],
+      "seat0": 0.4583333333333333,
+      "seconds": 24.5
+    },
+    {
+      "a": "greedy",
+      "b": "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 13,
+      "win_rate_a": 0.10833333333333334,
+      "ci95": [
+        0.0644107989410726,
+        0.1765550800527389
+      ],
+      "seat0": 0.5083333333333333,
+      "seconds": 27.8
+    },
+    {
+      "a": "greedy",
+      "b": "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 15,
+      "win_rate_a": 0.125,
+      "ci95": [
+        0.07723428880969682,
+        0.19603091448225032
+      ],
+      "seat0": 0.49166666666666664,
+      "seconds": 59.7
+    },
+    {
+      "a": "greedy",
+      "b": "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 14,
+      "win_rate_a": 0.11666666666666667,
+      "ci95": [
+        0.07078052921096241,
+        0.18633501193191693
+      ],
+      "seat0": 0.5,
+      "seconds": 62.6
+    },
+    {
+      "a": "fair:200:5:value",
+      "b": "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 50,
+      "win_rate_a": 0.4166666666666667,
+      "ci95": [
+        0.3323820653533033,
+        0.5061213131560184
+      ],
+      "seat0": 0.4166666666666667,
+      "seconds": 122.1
+    },
+    {
+      "a": "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "b": "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 57,
+      "win_rate_a": 0.475,
+      "ci95": [
+        0.3878193727928457,
+        0.5637316407599509
+      ],
+      "seat0": 0.5083333333333333,
+      "seconds": 89.9
+    },
+    {
+      "a": "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "b": "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 60,
+      "win_rate_a": 0.5,
+      "ci95": [
+        0.411937137430229,
+        0.588062862569771
+      ],
+      "seat0": 0.4666666666666667,
+      "seconds": 144.5
+    },
+    {
+      "a": "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "b": "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 55,
+      "win_rate_a": 0.4583333333333333,
+      "ci95": [
+        0.371859770816446,
+        0.5473919184382149
+      ],
+      "seat0": 0.44166666666666665,
+      "seconds": 135.4
+    },
+    {
+      "a": "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "b": "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 55,
+      "win_rate_a": 0.4583333333333333,
+      "ci95": [
+        0.371859770816446,
+        0.5473919184382149
+      ],
+      "seat0": 0.44166666666666665,
+      "seconds": 143.5
+    },
+    {
+      "a": "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "b": "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 55,
+      "win_rate_a": 0.4583333333333333,
+      "ci95": [
+        0.371859770816446,
+        0.5473919184382149
+      ],
+      "seat0": 0.5083333333333333,
+      "seconds": 121.0
+    },
+    {
+      "a": "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4",
+      "b": "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4",
+      "games": 120,
+      "wins_a": 58,
+      "win_rate_a": 0.48333333333333334,
+      "ci95": [
+        0.3958348942305447,
+        0.5718657814713197
+      ],
+      "seat0": 0.5,
+      "seconds": 169.1
+    }
+  ],
+  "avg_win_rate": {
+    "random": 0.11119047619047619,
+    "greedy": 0.18404761904761904,
+    "fair:200:5:value": 0.5642857142857143,
+    "fair:800:5:value": 0.6952380952380953,
+    "az-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4": 0.6023809523809524,
+    "azr-honest:experiments/017-strong-search/s800k2/ckpt_iter060.pt:200:4": 0.5833333333333333,
+    "az-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4": 0.6285714285714284,
+    "azr-honest:experiments/021-rust-core/rust_s800k2/ckpt_iter060.pt:200:4": 0.630952380952381
+  }
+}

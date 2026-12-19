@@ -1,0 +1,1054 @@
+{
+ "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+ "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+ "games": 4000,
+ "wins_a": 1871,
+ "win_rate_a": 0.46775,
+ "ci95": [
+  0.45232543707386713,
+  0.48323644929046844
+ ],
+ "seconds": 16339.220132827759,
+ "chunks": [
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 26,
+   "win_rate_a": 0.52,
+   "ci95": [
+    0.3851151225880844,
+    0.6520308760449429
+   ],
+   "seat0": 0.5,
+   "seconds": 1713.1
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.4,
+   "seconds": 1726.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 28,
+   "win_rate_a": 0.56,
+   "ci95": [
+    0.4230578680014353,
+    0.6883801278976466
+   ],
+   "seat0": 0.54,
+   "seconds": 1824.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 24,
+   "win_rate_a": 0.48,
+   "ci95": [
+    0.3479691239550571,
+    0.6148848774119157
+   ],
+   "seat0": 0.46,
+   "seconds": 1855.6
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 22,
+   "win_rate_a": 0.44,
+   "ci95": [
+    0.3116198721023534,
+    0.5769421319985648
+   ],
+   "seat0": 0.54,
+   "seconds": 1857.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 32,
+   "win_rate_a": 0.64,
+   "ci95": [
+    0.5014076201030195,
+    0.7586143703281711
+   ],
+   "seat0": 0.42,
+   "seconds": 1927.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 22,
+   "win_rate_a": 0.44,
+   "ci95": [
+    0.3116198721023534,
+    0.5769421319985648
+   ],
+   "seat0": 0.62,
+   "seconds": 1932.3
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 28,
+   "win_rate_a": 0.56,
+   "ci95": [
+    0.4230578680014353,
+    0.6883801278976466
+   ],
+   "seat0": 0.54,
+   "seconds": 1980.3
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 19,
+   "win_rate_a": 0.38,
+   "ci95": [
+    0.2586259584257722,
+    0.5184980497760643
+   ],
+   "seat0": 0.52,
+   "seconds": 1989.6
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 22,
+   "win_rate_a": 0.44,
+   "ci95": [
+    0.3116198721023534,
+    0.5769421319985648
+   ],
+   "seat0": 0.54,
+   "seconds": 1800.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 19,
+   "win_rate_a": 0.38,
+   "ci95": [
+    0.2586259584257722,
+    0.5184980497760643
+   ],
+   "seat0": 0.44,
+   "seconds": 1831.6
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 21,
+   "win_rate_a": 0.42,
+   "ci95": [
+    0.2937479723456693,
+    0.5576680331222217
+   ],
+   "seat0": 0.6,
+   "seconds": 1662.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.38,
+   "seconds": 1868.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 27,
+   "win_rate_a": 0.54,
+   "ci95": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "seat0": 0.56,
+   "seconds": 1874.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.46,
+   "seconds": 1892.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 22,
+   "win_rate_a": 0.44,
+   "ci95": [
+    0.3116198721023534,
+    0.5769421319985648
+   ],
+   "seat0": 0.46,
+   "seconds": 1822.5
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.44,
+   "seconds": 1888.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.44,
+   "seconds": 1946.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.5,
+   "seconds": 1700.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.54,
+   "seconds": 1822.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 18,
+   "win_rate_a": 0.36,
+   "ci95": [
+    0.24138562967182875,
+    0.49859237989698046
+   ],
+   "seat0": 0.46,
+   "seconds": 1840.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 27,
+   "win_rate_a": 0.54,
+   "ci95": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "seat0": 0.56,
+   "seconds": 1704.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 29,
+   "win_rate_a": 0.58,
+   "ci95": [
+    0.4423319668777783,
+    0.7062520276543307
+   ],
+   "seat0": 0.48,
+   "seconds": 1823.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 21,
+   "win_rate_a": 0.42,
+   "ci95": [
+    0.2937479723456693,
+    0.5576680331222217
+   ],
+   "seat0": 0.52,
+   "seconds": 1835.3
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 26,
+   "win_rate_a": 0.52,
+   "ci95": [
+    0.3851151225880844,
+    0.6520308760449429
+   ],
+   "seat0": 0.46,
+   "seconds": 1910.8
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 22,
+   "win_rate_a": 0.44,
+   "ci95": [
+    0.3116198721023534,
+    0.5769421319985648
+   ],
+   "seat0": 0.46,
+   "seconds": 1859.5
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.48,
+   "seconds": 1755.6
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 27,
+   "win_rate_a": 0.54,
+   "ci95": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "seat0": 0.48,
+   "seconds": 1810.5
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 28,
+   "win_rate_a": 0.56,
+   "ci95": [
+    0.4230578680014353,
+    0.6883801278976466
+   ],
+   "seat0": 0.42,
+   "seconds": 1765.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.36,
+   "seconds": 1877.0
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 19,
+   "win_rate_a": 0.38,
+   "ci95": [
+    0.2586259584257722,
+    0.5184980497760643
+   ],
+   "seat0": 0.56,
+   "seconds": 1884.0
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 32,
+   "win_rate_a": 0.64,
+   "ci95": [
+    0.5014076201030195,
+    0.7586143703281711
+   ],
+   "seat0": 0.5,
+   "seconds": 1907.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.5,
+   "seconds": 1906.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.56,
+   "seconds": 1814.8
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 28,
+   "win_rate_a": 0.56,
+   "ci95": [
+    0.4230578680014353,
+    0.6883801278976466
+   ],
+   "seat0": 0.58,
+   "seconds": 1884.0
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.34,
+   "seconds": 1863.1
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 21,
+   "win_rate_a": 0.42,
+   "ci95": [
+    0.2937479723456693,
+    0.5576680331222217
+   ],
+   "seat0": 0.44,
+   "seconds": 1818.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 26,
+   "win_rate_a": 0.52,
+   "ci95": [
+    0.3851151225880844,
+    0.6520308760449429
+   ],
+   "seat0": 0.34,
+   "seconds": 1808.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.48,
+   "seconds": 1815.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 18,
+   "win_rate_a": 0.36,
+   "ci95": [
+    0.24138562967182875,
+    0.49859237989698046
+   ],
+   "seat0": 0.5,
+   "seconds": 1996.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 27,
+   "win_rate_a": 0.54,
+   "ci95": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "seat0": 0.48,
+   "seconds": 1800.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 17,
+   "win_rate_a": 0.34,
+   "ci95": [
+    0.2243676963506106,
+    0.47846431458517147
+   ],
+   "seat0": 0.56,
+   "seconds": 1801.5
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.48,
+   "seconds": 1816.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 27,
+   "win_rate_a": 0.54,
+   "ci95": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "seat0": 0.68,
+   "seconds": 1946.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 24,
+   "win_rate_a": 0.48,
+   "ci95": [
+    0.3479691239550571,
+    0.6148848774119157
+   ],
+   "seat0": 0.5,
+   "seconds": 1870.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.4,
+   "seconds": 1729.1
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 32,
+   "win_rate_a": 0.64,
+   "ci95": [
+    0.5014076201030195,
+    0.7586143703281711
+   ],
+   "seat0": 0.5,
+   "seconds": 1861.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 19,
+   "win_rate_a": 0.38,
+   "ci95": [
+    0.2586259584257722,
+    0.5184980497760643
+   ],
+   "seat0": 0.56,
+   "seconds": 1875.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 18,
+   "win_rate_a": 0.36,
+   "ci95": [
+    0.24138562967182875,
+    0.49859237989698046
+   ],
+   "seat0": 0.58,
+   "seconds": 1762.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 32,
+   "win_rate_a": 0.64,
+   "ci95": [
+    0.5014076201030195,
+    0.7586143703281711
+   ],
+   "seat0": 0.42,
+   "seconds": 1836.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 19,
+   "win_rate_a": 0.38,
+   "ci95": [
+    0.2586259584257722,
+    0.5184980497760643
+   ],
+   "seat0": 0.52,
+   "seconds": 1794.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.62,
+   "seconds": 1852.0
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.48,
+   "seconds": 1927.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 21,
+   "win_rate_a": 0.42,
+   "ci95": [
+    0.2937479723456693,
+    0.5576680331222217
+   ],
+   "seat0": 0.28,
+   "seconds": 1943.8
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.48,
+   "seconds": 1778.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 29,
+   "win_rate_a": 0.58,
+   "ci95": [
+    0.4423319668777783,
+    0.7062520276543307
+   ],
+   "seat0": 0.6,
+   "seconds": 1899.3
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 25,
+   "win_rate_a": 0.5,
+   "ci95": [
+    0.36644286412332855,
+    0.6335571358766714
+   ],
+   "seat0": 0.44,
+   "seconds": 1649.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 17,
+   "win_rate_a": 0.34,
+   "ci95": [
+    0.2243676963506106,
+    0.47846431458517147
+   ],
+   "seat0": 0.4,
+   "seconds": 1894.6
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 21,
+   "win_rate_a": 0.42,
+   "ci95": [
+    0.2937479723456693,
+    0.5576680331222217
+   ],
+   "seat0": 0.4,
+   "seconds": 1828.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 18,
+   "win_rate_a": 0.36,
+   "ci95": [
+    0.24138562967182875,
+    0.49859237989698046
+   ],
+   "seat0": 0.5,
+   "seconds": 1812.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 27,
+   "win_rate_a": 0.54,
+   "ci95": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "seat0": 0.56,
+   "seconds": 1805.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 20,
+   "win_rate_a": 0.4,
+   "ci95": [
+    0.2760818978624575,
+    0.5381881089724063
+   ],
+   "seat0": 0.5,
+   "seconds": 1921.0
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 25,
+   "win_rate_a": 0.5,
+   "ci95": [
+    0.36644286412332855,
+    0.6335571358766714
+   ],
+   "seat0": 0.48,
+   "seconds": 1948.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 17,
+   "win_rate_a": 0.34,
+   "ci95": [
+    0.2243676963506106,
+    0.47846431458517147
+   ],
+   "seat0": 0.56,
+   "seconds": 1894.0
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 27,
+   "win_rate_a": 0.54,
+   "ci95": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "seat0": 0.48,
+   "seconds": 1712.3
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 26,
+   "win_rate_a": 0.52,
+   "ci95": [
+    0.3851151225880844,
+    0.6520308760449429
+   ],
+   "seat0": 0.54,
+   "seconds": 1809.3
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 25,
+   "win_rate_a": 0.5,
+   "ci95": [
+    0.36644286412332855,
+    0.6335571358766714
+   ],
+   "seat0": 0.52,
+   "seconds": 1836.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 24,
+   "win_rate_a": 0.48,
+   "ci95": [
+    0.3479691239550571,
+    0.6148848774119157
+   ],
+   "seat0": 0.7,
+   "seconds": 1924.6
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 21,
+   "win_rate_a": 0.42,
+   "ci95": [
+    0.2937479723456693,
+    0.5576680331222217
+   ],
+   "seat0": 0.52,
+   "seconds": 1912.9
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 18,
+   "win_rate_a": 0.36,
+   "ci95": [
+    0.24138562967182875,
+    0.49859237989698046
+   ],
+   "seat0": 0.58,
+   "seconds": 1968.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 26,
+   "win_rate_a": 0.52,
+   "ci95": [
+    0.3851151225880844,
+    0.6520308760449429
+   ],
+   "seat0": 0.46,
+   "seconds": 1767.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 21,
+   "win_rate_a": 0.42,
+   "ci95": [
+    0.2937479723456693,
+    0.5576680331222217
+   ],
+   "seat0": 0.52,
+   "seconds": 1868.3
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 26,
+   "win_rate_a": 0.52,
+   "ci95": [
+    0.3851151225880844,
+    0.6520308760449429
+   ],
+   "seat0": 0.62,
+   "seconds": 1558.5
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 18,
+   "win_rate_a": 0.36,
+   "ci95": [
+    0.24138562967182875,
+    0.49859237989698046
+   ],
+   "seat0": 0.42,
+   "seconds": 1656.2
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 29,
+   "win_rate_a": 0.58,
+   "ci95": [
+    0.4423319668777783,
+    0.7062520276543307
+   ],
+   "seat0": 0.4,
+   "seconds": 1553.8
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 25,
+   "win_rate_a": 0.5,
+   "ci95": [
+    0.36644286412332855,
+    0.6335571358766714
+   ],
+   "seat0": 0.48,
+   "seconds": 1640.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 23,
+   "win_rate_a": 0.46,
+   "ci95": [
+    0.3296943460178263,
+    0.5960136567161192
+   ],
+   "seat0": 0.6,
+   "seconds": 1621.7
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 32,
+   "win_rate_a": 0.64,
+   "ci95": [
+    0.5014076201030195,
+    0.7586143703281711
+   ],
+   "seat0": 0.54,
+   "seconds": 1372.6
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 22,
+   "win_rate_a": 0.44,
+   "ci95": [
+    0.3116198721023534,
+    0.5769421319985648
+   ],
+   "seat0": 0.38,
+   "seconds": 1409.4
+  },
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/N/ckpt_iter2080.pt:1600:4:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 26,
+   "win_rate_a": 0.52,
+   "ci95": [
+    0.3851151225880844,
+    0.6520308760449429
+   ],
+   "seat0": 0.5,
+   "seconds": 1351.2
+  }
+ ]
+}

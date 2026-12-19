@@ -1,0 +1,14 @@
+{
+  "seed": 10,
+  "code_commit": "a0dc391",
+  "params": {
+    "init": "049/net/ckpt_iter830.pt",
+    "gumbel": true,
+    "sims": 3200,
+    "K": 8,
+    "value_lambda": 0.25,
+    "games_per_iter": 200,
+    "max_seconds": 86400,
+    "lr": 0.001
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "a": "mcts:50",
+  "b": "greedy",
+  "games": 100,
+  "action_rules": false,
+  "seed0": 0,
+  "win_rate_a": 0.97,
+  "ci95_a": [
+    0.915479219195973,
+    0.9897456617765851
+  ],
+  "seat0_win_rate": 0.51,
+  "ci95_seat0": [
+    0.4134784047743415,
+    0.6057816990761385
+  ],
+  "avg_rounds": 3.9,
+  "avg_score_a": 46.37,
+  "avg_score_b": 8.16,
+  "seconds": 16.7
+}

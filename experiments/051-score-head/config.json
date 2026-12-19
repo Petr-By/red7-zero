@@ -1,0 +1,17 @@
+{
+  "seed": 11,
+  "code_commit": "fa6b472",
+  "params": {
+    "init": "029/az/ckpt_iter360.pt",
+    "score_beta": 1.0,
+    "score_clip": 1.5,
+    "score_loss_weight": 0.25,
+    "sims": 800,
+    "K": 2,
+    "value_lambda": 0.25,
+    "lr": 0.0003,
+    "games_per_iter": 200,
+    "max_seconds_per_arm": 21600,
+    "control": "same without score head"
+  }
+}

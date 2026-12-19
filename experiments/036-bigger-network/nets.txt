@@ -1,0 +1,1 @@
+new=experiments/036-bigger-network/net/ckpt_iter100.pt old=experiments/029-full-rules-first-agents/az/ckpt_iter360.pt

@@ -1,0 +1,27 @@
+{
+ "a": "azgz-search:experiments/067-plateau-causes/G/grown_384x8.pt:200:2:3",
+ "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:200:2:3",
+ "games": 18,
+ "wins_a": 7,
+ "win_rate_a": 0.3888888888888889,
+ "ci95": [
+  0.20304991926931162,
+  0.6138133141934384
+ ],
+ "seconds": 29.430437088012695,
+ "chunks": [
+  {
+   "a": "azgz-search:experiments/067-plateau-causes/G/grown_384x8.pt:200:2:3",
+   "b": "azgz-search:experiments/066-longer-training/C/ckpt_iter1780.pt:200:2:3",
+   "games": 18,
+   "wins_a": 7,
+   "win_rate_a": 0.3888888888888889,
+   "ci95": [
+    0.20304991926931162,
+    0.6138133141934384
+   ],
+   "seat0": 0.5555555555555556,
+   "seconds": 29.0
+  }
+ ]
+}

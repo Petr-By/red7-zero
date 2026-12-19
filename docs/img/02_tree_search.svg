@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="860" height="360" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker></defs>
+<text x="430" y="26" text-anchor="middle" font-size="17" font-weight="bold">Tree search: one "simulation" = 4 steps, repeated --sims times</text>
+<!-- panel template -->
+<g transform="translate(20,45)">
+<rect width="195" height="300" rx="8" fill="#f7fafc" stroke="#cbd5e0"/>
+<text x="97" y="22" text-anchor="middle" font-weight="bold" fill="#2b6cb0">1. Select</text>
+<circle cx="97" cy="55" r="12" fill="#2b6cb0"/><circle cx="55" cy="105" r="10" fill="#90cdf4"/><circle cx="97" cy="105" r="10" fill="#2b6cb0"/><circle cx="140" cy="105" r="10" fill="#90cdf4"/>
+<circle cx="80" cy="150" r="9" fill="#2b6cb0"/><circle cx="115" cy="150" r="9" fill="#90cdf4"/>
+<line x1="97" y1="67" x2="55" y2="95" stroke="#a0aec0"/><line x1="97" y1="67" x2="97" y2="95" stroke="#2b6cb0" stroke-width="3"/><line x1="97" y1="67" x2="140" y2="95" stroke="#a0aec0"/>
+<line x1="97" y1="115" x2="80" y2="141" stroke="#2b6cb0" stroke-width="3"/><line x1="97" y1="115" x2="115" y2="141" stroke="#a0aec0"/>
+<text x="10" y="190" font-size="12">Walk down from the current</text><text x="10" y="206" font-size="12">position. At each step pick the</text><text x="10" y="222" font-size="12">move with the best score:</text>
+<text x="10" y="244" font-size="12" font-weight="bold">  how good it looked so far</text><text x="10" y="260" font-size="12" font-weight="bold">  + bonus if rarely tried</text>
+<text x="10" y="284" font-size="11" fill="#4a5568">bonus size = exploration constant</text>
+</g>
+<g transform="translate(232,45)">
+<rect width="195" height="300" rx="8" fill="#f7fafc" stroke="#cbd5e0"/>
+<text x="97" y="22" text-anchor="middle" font-weight="bold" fill="#2f855a">2. Expand</text>
+<circle cx="97" cy="55" r="12" fill="#2b6cb0"/><circle cx="97" cy="105" r="10" fill="#2b6cb0"/><circle cx="80" cy="150" r="9" fill="#2b6cb0"/>
+<line x1="97" y1="67" x2="97" y2="95" stroke="#2b6cb0" stroke-width="3"/><line x1="97" y1="115" x2="80" y2="141" stroke="#2b6cb0" stroke-width="3"/>
+<circle cx="80" cy="190" r="9" fill="#2f855a"/><line x1="80" y1="159" x2="80" y2="181" stroke="#2f855a" stroke-width="3" stroke-dasharray="4 2"/>
+<text x="10" y="230" font-size="12">At the edge of the tree, add one</text><text x="10" y="246" font-size="12">new position (try one move that</text><text x="10" y="262" font-size="12">has never been tried here).</text>
+</g>
+<g transform="translate(444,45)">
+<rect width="195" height="300" rx="8" fill="#f7fafc" stroke="#cbd5e0"/>
+<text x="97" y="22" text-anchor="middle" font-weight="bold" fill="#c05621">3. Evaluate</text>
+<circle cx="97" cy="55" r="12" fill="#2b6cb0"/><circle cx="97" cy="105" r="10" fill="#2b6cb0"/><circle cx="80" cy="150" r="9" fill="#2b6cb0"/><circle cx="80" cy="190" r="9" fill="#2f855a"/>
+<line x1="97" y1="67" x2="97" y2="95" stroke="#2b6cb0" stroke-width="3"/><line x1="97" y1="115" x2="80" y2="141" stroke="#2b6cb0" stroke-width="3"/><line x1="80" y1="159" x2="80" y2="181" stroke="#2f855a" stroke-width="3"/>
+<path d="M80,199 l12,10 l-14,10 l12,10 l-12,10" fill="none" stroke="#c05621" stroke-width="2"/>
+<text x="100" y="230" font-size="12" fill="#c05621">random</text><text x="100" y="244" font-size="12" fill="#c05621">moves</text>
+<text x="8" y="262" font-size="12"><tspan font-weight="bold">Plain search:</tspan> random moves</text><text x="8" y="276" font-size="12">to round end; value = score gap.</text>
+<text x="8" y="292" font-size="12"><tspan font-weight="bold">AlphaZero:</tspan> ask the network.</text>
+</g>
+<g transform="translate(656,45)">
+<rect width="185" height="300" rx="8" fill="#f7fafc" stroke="#cbd5e0"/>
+<text x="92" y="22" text-anchor="middle" font-weight="bold" fill="#6b46c1">4. Back up</text>
+<circle cx="92" cy="55" r="12" fill="#6b46c1"/><circle cx="92" cy="105" r="10" fill="#6b46c1"/><circle cx="75" cy="150" r="9" fill="#6b46c1"/><circle cx="75" cy="190" r="9" fill="#6b46c1"/>
+<line x1="75" y1="181" x2="75" y2="159" stroke="#6b46c1" stroke-width="3" marker-end="url(#a)"/><line x1="78" y1="141" x2="90" y2="115" stroke="#6b46c1" stroke-width="3" marker-end="url(#a)"/><line x1="92" y1="95" x2="92" y2="67" stroke="#6b46c1" stroke-width="3" marker-end="url(#a)"/>
+<text x="112" y="152" font-size="12" fill="#6b46c1">+0.4</text><text x="112" y="108" font-size="12" fill="#6b46c1">-0.4</text><text x="112" y="58" font-size="12" fill="#6b46c1">+0.4</text>
+<text x="8" y="230" font-size="12">Add the result to every position</text><text x="8" y="246" font-size="12">on the path. The sign flips each</text><text x="8" y="262" font-size="12">level: good for me = bad for you.</text>
+<text x="8" y="286" font-size="12">Finally play the most-visited move.</text>
+</g>
+</svg>

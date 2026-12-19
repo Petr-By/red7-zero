@@ -1,0 +1,534 @@
+{
+ "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+ "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+ "games": 2000,
+ "wins_a": 1778,
+ "win_rate_a": 0.889,
+ "ci95": [
+  0.8744797937577967,
+  0.9020286887490042
+ ],
+ "seconds": 7126.782548904419,
+ "chunks": [
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.54,
+   "seconds": 1465.8
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 47,
+   "win_rate_a": 0.94,
+   "ci95": [
+    0.8378265662912299,
+    0.9793854036353695
+   ],
+   "seat0": 0.52,
+   "seconds": 1468.7
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 37,
+   "win_rate_a": 0.74,
+   "ci95": [
+    0.6044657801100008,
+    0.8412862034863262
+   ],
+   "seat0": 0.48,
+   "seconds": 1471.2
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.52,
+   "seconds": 1472.7
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 46,
+   "win_rate_a": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "seat0": 0.58,
+   "seconds": 1475.0
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.48,
+   "seconds": 1482.4
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 46,
+   "win_rate_a": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "seat0": 0.46,
+   "seconds": 1491.0
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.44,
+   "seconds": 1494.4
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.54,
+   "seconds": 1509.4
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 47,
+   "win_rate_a": 0.94,
+   "ci95": [
+    0.8378265662912299,
+    0.9793854036353695
+   ],
+   "seat0": 0.52,
+   "seconds": 1402.1
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.48,
+   "seconds": 1484.8
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 47,
+   "win_rate_a": 0.94,
+   "ci95": [
+    0.8378265662912299,
+    0.9793854036353695
+   ],
+   "seat0": 0.44,
+   "seconds": 1468.9
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 47,
+   "win_rate_a": 0.94,
+   "ci95": [
+    0.8378265662912299,
+    0.9793854036353695
+   ],
+   "seat0": 0.48,
+   "seconds": 1513.1
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.5,
+   "seconds": 1537.5
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 46,
+   "win_rate_a": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "seat0": 0.5,
+   "seconds": 1552.2
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.5,
+   "seconds": 1555.8
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.54,
+   "seconds": 1564.4
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 41,
+   "win_rate_a": 0.82,
+   "ci95": [
+    0.6920368054529739,
+    0.902299172675462
+   ],
+   "seat0": 0.52,
+   "seconds": 1619.5
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.54,
+   "seconds": 1422.9
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.44,
+   "seconds": 1482.0
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.52,
+   "seconds": 1429.1
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 46,
+   "win_rate_a": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "seat0": 0.54,
+   "seconds": 1502.9
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.56,
+   "seconds": 1674.2
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.54,
+   "seconds": 1522.5
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.52,
+   "seconds": 1589.7
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 46,
+   "win_rate_a": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "seat0": 0.5,
+   "seconds": 1536.2
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 46,
+   "win_rate_a": 0.92,
+   "ci95": [
+    0.8116149745493629,
+    0.9684509967442093
+   ],
+   "seat0": 0.5,
+   "seconds": 1659.4
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.54,
+   "seconds": 1564.2
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 43,
+   "win_rate_a": 0.86,
+   "ci95": [
+    0.738135428014719,
+    0.9304925473797714
+   ],
+   "seat0": 0.6,
+   "seconds": 1580.6
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 47,
+   "win_rate_a": 0.94,
+   "ci95": [
+    0.8378265662912299,
+    0.9793854036353695
+   ],
+   "seat0": 0.52,
+   "seconds": 1515.5
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 43,
+   "win_rate_a": 0.86,
+   "ci95": [
+    0.738135428014719,
+    0.9304925473797714
+   ],
+   "seat0": 0.48,
+   "seconds": 1660.9
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 43,
+   "win_rate_a": 0.86,
+   "ci95": [
+    0.738135428014719,
+    0.9304925473797714
+   ],
+   "seat0": 0.6,
+   "seconds": 1501.2
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 40,
+   "win_rate_a": 0.8,
+   "ci95": [
+    0.6696262789551477,
+    0.8875637005402612
+   ],
+   "seat0": 0.58,
+   "seconds": 1545.1
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 44,
+   "win_rate_a": 0.88,
+   "ci95": [
+    0.7619492111337642,
+    0.9438247628937535
+   ],
+   "seat0": 0.5,
+   "seconds": 1494.7
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.48,
+   "seconds": 1461.0
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 43,
+   "win_rate_a": 0.86,
+   "ci95": [
+    0.738135428014719,
+    0.9304925473797714
+   ],
+   "seat0": 0.56,
+   "seconds": 1569.5
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.44,
+   "seconds": 1133.9
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 43,
+   "win_rate_a": 0.86,
+   "ci95": [
+    0.738135428014719,
+    0.9304925473797714
+   ],
+   "seat0": 0.56,
+   "seconds": 1063.1
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 45,
+   "win_rate_a": 0.9,
+   "ci95": [
+    0.7863950966521162,
+    0.956524876008429
+   ],
+   "seat0": 0.52,
+   "seconds": 1058.2
+  },
+  {
+   "a": "azgzp-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3:1",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:1600:4:3",
+   "games": 50,
+   "wins_a": 43,
+   "win_rate_a": 0.86,
+   "ci95": [
+    0.738135428014719,
+    0.9304925473797714
+   ],
+   "seat0": 0.52,
+   "seconds": 1012.6
+  }
+ ]
+}

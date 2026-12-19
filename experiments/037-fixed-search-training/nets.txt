@@ -1,0 +1,1 @@
+new=experiments/037-fixed-search-training/net/ckpt_iter550.pt old=experiments/029-full-rules-first-agents/az/ckpt_iter360.pt

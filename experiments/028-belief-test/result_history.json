@@ -1,0 +1,101 @@
+{
+ "model": "history",
+ "train_positions": 283705,
+ "test_positions": 71532,
+ "log": [
+  {
+   "epoch": 1,
+   "n": 40000,
+   "ce_bits_model": 0.6419,
+   "ce_bits_uniform": 0.6473,
+   "ce_reduction": 0.0083,
+   "topk_hit_model": 0.2246,
+   "topk_hit_uniform": 0.1747,
+   "seconds": 20
+  },
+  {
+   "epoch": 2,
+   "n": 40000,
+   "ce_bits_model": 0.6391,
+   "ce_bits_uniform": 0.6473,
+   "ce_reduction": 0.0127,
+   "topk_hit_model": 0.2315,
+   "topk_hit_uniform": 0.1724,
+   "seconds": 37
+  },
+  {
+   "epoch": 3,
+   "n": 40000,
+   "ce_bits_model": 0.6379,
+   "ce_bits_uniform": 0.6473,
+   "ce_reduction": 0.0145,
+   "topk_hit_model": 0.2323,
+   "topk_hit_uniform": 0.1741,
+   "seconds": 56
+  },
+  {
+   "epoch": 4,
+   "n": 40000,
+   "ce_bits_model": 0.6388,
+   "ce_bits_uniform": 0.6473,
+   "ce_reduction": 0.0131,
+   "topk_hit_model": 0.2308,
+   "topk_hit_uniform": 0.1749,
+   "seconds": 76
+  },
+  {
+   "epoch": 5,
+   "n": 40000,
+   "ce_bits_model": 0.6402,
+   "ce_bits_uniform": 0.6473,
+   "ce_reduction": 0.0109,
+   "topk_hit_model": 0.2282,
+   "topk_hit_uniform": 0.1735,
+   "seconds": 95
+  },
+  {
+   "epoch": 6,
+   "n": 40000,
+   "ce_bits_model": 0.6448,
+   "ce_bits_uniform": 0.6473,
+   "ce_reduction": 0.0039,
+   "topk_hit_model": 0.2259,
+   "topk_hit_uniform": 0.1741,
+   "seconds": 115
+  }
+ ],
+ "final": {
+  "all": {
+   "n": 71532,
+   "ce_bits_model": 0.6445,
+   "ce_bits_uniform": 0.6473,
+   "ce_reduction": 0.0044,
+   "topk_hit_model": 0.2255,
+   "topk_hit_uniform": 0.1731
+  },
+  "move 0-1": {
+   "n": 15122,
+   "ce_bits_model": 0.7306,
+   "ce_bits_uniform": 0.7303,
+   "ce_reduction": -0.0005,
+   "topk_hit_model": 0.2231,
+   "topk_hit_uniform": 0.2059
+  },
+  "move 2-5": {
+   "n": 26545,
+   "ce_bits_model": 0.6885,
+   "ce_bits_uniform": 0.6923,
+   "ce_reduction": 0.0055,
+   "topk_hit_model": 0.2364,
+   "topk_hit_uniform": 0.1903
+  },
+  "move 6+": {
+   "n": 29865,
+   "ce_bits_model": 0.5617,
+   "ce_bits_uniform": 0.5653,
+   "ce_reduction": 0.0063,
+   "topk_hit_model": 0.217,
+   "topk_hit_uniform": 0.1421
+  }
+ }
+}

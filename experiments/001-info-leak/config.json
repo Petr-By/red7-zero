@@ -1,0 +1,1 @@
+{"seed": "game i uses seed i, blocks start at 0/1000/2000/3000/4000/7000", "code_commit": "uncommitted at run time", "params": {"rollout_depth": 30, "uct_c": 1.4142, "honest_K": [5, 10], "sims": [50, 200, 800], "agg": ["visits", "value"]}}

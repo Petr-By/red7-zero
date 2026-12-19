@@ -1,0 +1,27 @@
+{
+ "a": "azgzx-search:experiments/051-score-head/C/ckpt_iter400.pt:200:2:3",
+ "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:200:2:3",
+ "games": 18,
+ "wins_a": 15,
+ "win_rate_a": 0.8333333333333334,
+ "ci95": [
+  0.6077750036164076,
+  0.9416352959953425
+ ],
+ "seconds": 17.437997102737427,
+ "chunks": [
+  {
+   "a": "azgzx-search:experiments/051-score-head/C/ckpt_iter400.pt:200:2:3",
+   "b": "azgz-search:experiments/051-score-head/C/ckpt_iter400.pt:200:2:3",
+   "games": 18,
+   "wins_a": 15,
+   "win_rate_a": 0.8333333333333334,
+   "ci95": [
+    0.6077750036164076,
+    0.9416352959953425
+   ],
+   "seat0": 0.4444444444444444,
+   "seconds": 17.0
+  }
+ ]
+}

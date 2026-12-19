@@ -1,0 +1,21 @@
+{
+  "a": "greedy",
+  "b": "greedy",
+  "games": 1000,
+  "action_rules": false,
+  "seed0": 0,
+  "win_rate_a": 0.524,
+  "ci95_a": [
+    0.4930127051149756,
+    0.5548036037528778
+  ],
+  "seat0_win_rate": 0.502,
+  "ci95_seat0": [
+    0.47106162688393816,
+    0.5329230655217162
+  ],
+  "avg_rounds": 5.398,
+  "avg_score_a": 32.738,
+  "avg_score_b": 31.551,
+  "seconds": 5.4
+}

@@ -1,0 +1,32 @@
+positions 101084 from 600 games
+
+squared error of the value vs its training target (0.75 round + 0.25 game):
+  all                              n=101084  error 0.137 [0.136,0.139]  bias -0.003  (constant-guess error 0.432, explained 68.2%)
+by out-of-play cards the network cannot see (canvas under the top + score piles):
+  0-0 unseen out                   n=  2569  error 0.186 [0.179,0.193]  bias -0.028  (constant-guess error 0.201, explained  7.3%)
+  1-5 unseen out                   n= 17583  error 0.166 [0.163,0.169]  bias -0.013  (constant-guess error 0.307, explained 45.9%)
+  6-10 unseen out                  n= 26523  error 0.136 [0.134,0.139]  bias -0.006  (constant-guess error 0.415, explained 67.1%)
+  11-15 unseen out                 n= 25801  error 0.120 [0.118,0.122]  bias +0.003  (constant-guess error 0.468, explained 74.3%)
+  16-49 unseen out                 n= 28608  error 0.132 [0.129,0.135]  bias +0.004  (constant-guess error 0.512, explained 74.3%)
+by cards in hand (mover / opponent):
+  mover hand 0-1                   n=  3235  error 0.116 [0.107,0.125]  bias -0.004  (constant-guess error 0.433, explained 73.3%)
+  mover hand 2-3                   n= 11974  error 0.137 [0.133,0.142]  bias -0.000  (constant-guess error 0.475, explained 71.1%)
+  mover hand 4-5                   n= 32279  error 0.142 [0.139,0.144]  bias -0.001  (constant-guess error 0.435, explained 67.4%)
+  mover hand 6-9                   n= 53596  error 0.136 [0.134,0.138]  bias -0.004  (constant-guess error 0.406, explained 66.5%)
+  opponent hand 0-1                n=  3701  error 0.124 [0.116,0.131]  bias -0.028  (constant-guess error 0.434, explained 71.5%)
+  opponent hand 2-3                n= 11555  error 0.137 [0.132,0.142]  bias -0.003  (constant-guess error 0.473, explained 71.0%)
+  opponent hand 4-9                n= 85828  error 0.138 [0.137,0.139]  bias -0.001  (constant-guess error 0.416, explained 66.9%)
+by game stage (leader's score before this round):
+  leader 0-9                       n= 25445  error 0.189 [0.186,0.192]  bias -0.014  (constant-guess error 0.267, explained 29.1%)
+  leader 10-19                     n= 23492  error 0.151 [0.148,0.153]  bias -0.002  (constant-guess error 0.381, explained 60.4%)
+  leader 20-29                     n= 24165  error 0.117 [0.115,0.120]  bias -0.001  (constant-guess error 0.469, explained 75.0%)
+  leader 30-39                     n= 27982  error 0.096 [0.094,0.099]  bias +0.007  (constant-guess error 0.593, explained 83.7%)
+
+calibration vs the GAME result (value bin -> mover's actual win rate):
+  value [-1.0,-0.6)  n= 18032  mover wins game  8.0%   mean target -0.78  mean value -0.78
+  value [-0.6,-0.3)  n= 16240  mover wins game 27.1%   mean target -0.45  mean value -0.45
+  value [-0.3,-0.1)  n= 12331  mover wins game 40.0%   mean target -0.19  mean value -0.20
+  value [-0.1,+0.1)  n= 10984  mover wins game 50.3%   mean target +0.01  mean value +0.00
+  value [+0.1,+0.3)  n= 11280  mover wins game 60.4%   mean target +0.21  mean value +0.20
+  value [+0.3,+0.6)  n= 14803  mover wins game 73.3%   mean target +0.45  mean value +0.45
+  value [+0.6,+1.0)  n= 17414  mover wins game 92.2%   mean target +0.78  mean value +0.78

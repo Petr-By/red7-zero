@@ -1,0 +1,28 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.14.3",
+  "torch": "2.14.1",
+  "cpu_count": 10,
+  "mps": true,
+  "cuda": false,
+  "sims": 50,
+  "params": 1221573,
+  "forward_ms": {
+    "cpu_bs1": 0.129,
+    "cpu_bs64": 0.591,
+    "cpu_bs512": 2.041,
+    "mps_bs1": 0.787,
+    "mps_bs64": 0.792,
+    "mps_bs512": 1.107
+  },
+  "train_step_ms": {
+    "cpu": 7.6,
+    "mps": 6.58
+  },
+  "selfplay_s_per_game": 0.2,
+  "moves_per_game": 16.2,
+  "est_games_per_hour_1proc": 18557,
+  "est_games_per_hour_parallel": 148456,
+  "workers_assumed": 8
+}

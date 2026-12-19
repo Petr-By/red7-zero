@@ -1,0 +1,42 @@
+{
+  "random": {
+    "rating": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "rollout:200:4": {
+    "rating": 671.1673370187065,
+    "lo": 584.6617882389439,
+    "hi": 766.6631574743566
+  },
+  "rollout:800:4": {
+    "rating": 887.2104758822816,
+    "lo": 791.3223623987338,
+    "hi": 983.1460659264178
+  },
+  "rollout:3200:4": {
+    "rating": 964.1865956158056,
+    "lo": 873.4571310642607,
+    "hi": 1062.4260633799252
+  },
+  "ppo:experiments/029-full-rules-first-agents/ppo/ckpt_iter1125.pt": {
+    "rating": 855.1216166169372,
+    "lo": 766.1046732632658,
+    "hi": 954.0949173293919
+  },
+  "ppo-search:experiments/029-full-rules-first-agents/ppo/ckpt_iter1125.pt:200:4": {
+    "rating": 979.9469722145094,
+    "lo": 890.6780764959677,
+    "hi": 1072.7168917069891
+  },
+  "az:experiments/029-full-rules-first-agents/az/ckpt_iter110.pt": {
+    "rating": 928.2935517176672,
+    "lo": 840.9652358184098,
+    "hi": 1021.7000321277643
+  },
+  "az-search:experiments/029-full-rules-first-agents/az/ckpt_iter110.pt:200:4": {
+    "rating": 1125.8751138116174,
+    "lo": 1036.6836068047012,
+    "hi": 1225.7935691442003
+  }
+}

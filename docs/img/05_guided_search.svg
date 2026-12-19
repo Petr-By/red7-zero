@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="860" height="470" fill="#ffffff"/>
+<text x="430" y="26" text-anchor="middle" font-size="17" font-weight="bold">Network-guided search (the "PUCT" rule): how a move is picked inside the tree</text>
+<rect x="20" y="45" width="820" height="62" rx="8" fill="#f7fafc" stroke="#cbd5e0"/>
+<text x="40" y="70" font-size="15"><tspan font-weight="bold" fill="#2b6cb0">score(move) = </tspan><tspan fill="#2f855a" font-weight="bold">average value so far</tspan><tspan> + </tspan><tspan fill="#c05621" font-weight="bold">c_puct × prior from network × √(parent visits) / (1 + move visits)</tspan></text>
+<text x="430" y="94" text-anchor="middle" font-size="12" fill="#4a5568">first part = exploit what the search has learned;  second part = explore what the network suggests, shrinking as the move gets visited</text>
+<text x="40" y="140" font-weight="bold">Example: 3 moves after 40 simulations (c_puct = 1)</text>
+<g font-size="12">
+<text x="40" y="172">Move A: prior 0.60, 30 visits, value +0.10</text>
+<rect x="340" y="160" width="40" height="16" fill="#2f855a"/><rect x="380" y="160" width="49" height="16" fill="#c05621"/><text x="436" y="173">= 0.10 + 0.12 = 0.22</text>
+<text x="40" y="202">Move B: prior 0.30, 8 visits, value +0.15</text>
+<rect x="340" y="190" width="60" height="16" fill="#2f855a"/><rect x="400" y="190" width="84" height="16" fill="#c05621"/><text x="491" y="203">= 0.15 + 0.21 = 0.36  ← picked next</text>
+<text x="40" y="232">Move C: prior 0.10, 2 visits, value -0.20</text>
+<rect x="260" y="220" width="80" height="16" fill="#2f855a" opacity="0.5"/><rect x="340" y="220" width="84" height="16" fill="#c05621"/><text x="431" y="233">= -0.20 + 0.21 = 0.01</text>
+<line x1="340" y1="150" x2="340" y2="245" stroke="#1a202c"/><text x="336" y="258" font-size="11" text-anchor="middle">0</text>
+</g>
+<text x="40" y="285">The leaf is not played out randomly: the network's <tspan font-weight="bold">value</tspan> is the result, its <tspan font-weight="bold">policy</tspan> gives priors to the new moves.</text>
+<g font-size="12.5">
+<rect x="20" y="305" width="265" height="155" rx="8" fill="#fffaf0" stroke="#c05621"/>
+<text x="152" y="327" text-anchor="middle" font-weight="bold" fill="#c05621">c_puct (we use 1.0)</text>
+<text x="32" y="351">How much to trust the network's</text><text x="32" y="369">suggestions vs. the search results.</text>
+<text x="32" y="393">high: explores what the net likes</text><text x="32" y="411">low: sticks to moves that scored well</text>
+<text x="32" y="441" fill="#4a5568">not tuned yet in our runs</text>
+<rect x="297" y="305" width="265" height="155" rx="8" fill="#faf5ff" stroke="#6b46c1"/>
+<text x="429" y="327" text-anchor="middle" font-weight="bold" fill="#6b46c1">Root noise (training only)</text>
+<text x="309" y="351">Random noise mixed into the priors at</text><text x="309" y="369">the top of the tree, so self-play also</text><text x="309" y="387">tries moves the net dislikes.</text>
+<text x="309" y="411">noise share 0.25 (eps), noise</text><text x="309" y="429">"spikiness" 0.3 (Dirichlet alpha)</text>
+<text x="309" y="451" fill="#4a5568">off when testing strength</text>
+<rect x="574" y="305" width="266" height="155" rx="8" fill="#ebf4ff" stroke="#2b6cb0"/>
+<text x="707" y="327" text-anchor="middle" font-weight="bold" fill="#2b6cb0">Temperature: final choice</text>
+<text x="586" y="351">After the search, each move has a vote</text><text x="586" y="369">count (visits).</text>
+<text x="586" y="393">temperature 1: pick in proportion to</text><text x="586" y="411">votes (first --temp-moves = 30 moves)</text>
+<text x="586" y="435">temperature 0: always the top move</text><text x="586" y="453">(rest of the game, and all test games)</text>
+</g>
+</svg>

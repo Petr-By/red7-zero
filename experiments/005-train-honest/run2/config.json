@@ -1,0 +1,21 @@
+{
+  "out": "experiments/005-train-honest/run2",
+  "iters": 30,
+  "games_per_iter": 100,
+  "grad_steps": 200,
+  "batch": 256,
+  "lr": 0.001,
+  "sims": 100,
+  "K": 4,
+  "temp_moves": 30,
+  "value_mode": "mix",
+  "value_lambda": 0.5,
+  "buffer": 100000,
+  "eval_games": 100,
+  "eval_opponents": "random,greedy",
+  "eval_every": 1,
+  "save_every": 5,
+  "procs": 8,
+  "seed": 0,
+  "max_seconds": 3300.0
+}

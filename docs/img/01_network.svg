@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="820" height="380" fill="#ffffff"/>
+<text x="410" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a202c">The network: what it sees and what it says</text>
+<rect x="20" y="50" width="250" height="300" rx="8" fill="#ebf4ff" stroke="#2b6cb0"/>
+<text x="145" y="72" text-anchor="middle" font-weight="bold" fill="#2b6cb0">Input: 208 numbers</text>
+<text x="34" y="98" fill="#1a202c">49  my hand (1 = I hold this card)</text>
+<text x="34" y="120" fill="#1a202c">49  my palette</text>
+<text x="34" y="142" fill="#1a202c">49  opponent's palette</text>
+<text x="34" y="164" fill="#1a202c">49  top card of the canvas</text>
+<text x="34" y="186" fill="#1a202c"> 7  which rule is active</text>
+<text x="34" y="208" fill="#1a202c"> 5  both scores, both hand</text>
+<text x="34" y="224" fill="#1a202c">     sizes, cards left in deck</text>
+<rect x="34" y="250" width="222" height="86" rx="6" fill="#fff5f5" stroke="#c53030" stroke-dasharray="4 3"/>
+<text x="145" y="272" text-anchor="middle" font-weight="bold" fill="#c53030">NOT included</text>
+<text x="145" y="292" text-anchor="middle" fill="#1a202c">the opponent's hand</text>
+<text x="145" y="310" text-anchor="middle" fill="#1a202c">and the order of the deck</text>
+<text x="145" y="328" text-anchor="middle" fill="#4a5568" font-size="12">(hidden in the real game)</text>
+<line x1="270" y1="200" x2="320" y2="200" stroke="#4a5568" stroke-width="2" marker-end="url(#a)"/>
+<rect x="320" y="110" width="180" height="180" rx="8" fill="#f7fafc" stroke="#4a5568"/>
+<text x="410" y="134" text-anchor="middle" font-weight="bold" fill="#1a202c">Neural network</text>
+<rect x="345" y="148" width="130" height="22" rx="4" fill="#e2e8f0"/><text x="410" y="164" text-anchor="middle">input layer, 256 wide</text>
+<rect x="345" y="176" width="130" height="22" rx="4" fill="#cbd5e0"/><text x="410" y="192" text-anchor="middle">block 1</text>
+<text x="410" y="214" text-anchor="middle" fill="#4a5568">...</text>
+<rect x="345" y="222" width="130" height="22" rx="4" fill="#cbd5e0"/><text x="410" y="238" text-anchor="middle">block 6</text>
+<text x="410" y="270" text-anchor="middle" font-size="12" fill="#4a5568">--hidden 256, --blocks 6</text>
+<line x1="500" y1="170" x2="550" y2="120" stroke="#4a5568" stroke-width="2" marker-end="url(#a)"/>
+<line x1="500" y1="230" x2="550" y2="275" stroke="#4a5568" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="50" width="250" height="150" rx="8" fill="#f0fff4" stroke="#2f855a"/>
+<text x="675" y="72" text-anchor="middle" font-weight="bold" fill="#2f855a">Policy: "which move?"</text>
+<text x="564" y="96">A score for each of 2,500 move slots:</text>
+<text x="564" y="116">forfeit, play to palette, play to</text>
+<text x="564" y="134">canvas (change rule), or both.</text>
+<text x="564" y="158">Illegal slots are dropped, the rest</text>
+<text x="564" y="176">become probabilities (sum to 1).</text>
+<rect x="550" y="215" width="250" height="135" rx="8" fill="#fffaf0" stroke="#c05621"/>
+<text x="675" y="237" text-anchor="middle" font-weight="bold" fill="#c05621">Value: "am I winning?"</text>
+<text x="564" y="261">One number from -1 to +1.</text>
+<text x="564" y="281">+1 = I will surely win,</text>
+<text x="564" y="299">-1 = I will surely lose.</text>
+<text x="564" y="323">What exactly it predicts is set by</text>
+<text x="564" y="341">the value target (section 6).</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker></defs>
+</svg>

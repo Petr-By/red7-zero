@@ -1,0 +1,42 @@
+{
+  "random": {
+    "rating": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+  },
+  "greedy": {
+    "rating": 70.05675001784863,
+    "lo": 54.85123755910261,
+    "hi": 85.61947164653793
+  },
+  "fair:800:5:value": {
+    "rating": 511.7188276718503,
+    "lo": 485.70982235214035,
+    "hi": 542.4035549884603
+  },
+  "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4": {
+    "rating": 585.8062812999478,
+    "lo": 559.8717637971688,
+    "hi": 616.5381519180961
+  },
+  "az-raw:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt": {
+    "rating": 477.3687080594075,
+    "lo": 451.3181845914082,
+    "hi": 509.00211929072
+  },
+  "ppo:experiments/026-ppo-baseline/run_seed0_kl015/ckpt_iter1300.pt": {
+    "rating": 480.6239520979346,
+    "lo": 451.3630194866995,
+    "hi": 511.4871164909886
+  },
+  "ppo-search:experiments/026-ppo-baseline/run_seed0_kl015/ckpt_iter1300.pt:200:4": {
+    "rating": 535.371840703499,
+    "lo": 504.060764988732,
+    "hi": 565.4125665882635
+  },
+  "ppo-search:experiments/026-ppo-baseline/run_seed0_kl015/ckpt_iter1300.pt:200:4:noshift": {
+    "rating": 520.0621416750148,
+    "lo": 494.2456702358768,
+    "hi": 552.887171613933
+  }
+}

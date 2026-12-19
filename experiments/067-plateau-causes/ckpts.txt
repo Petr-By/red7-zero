@@ -1,0 +1,3 @@
+N=experiments/067-plateau-causes/N/ckpt_iter2080.pt
+T=experiments/067-plateau-causes/T/ckpt_iter2010.pt
+G=experiments/067-plateau-causes/G/ckpt_iter150.pt

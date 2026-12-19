@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="860" height="400" fill="#ffffff"/>
+<text x="430" y="26" text-anchor="middle" font-size="17" font-weight="bold">Value target: what the network's value number is trained to predict</text>
+<text x="40" y="60" font-weight="bold">One game = several rounds (about 6) until someone reaches 40 points; each round has about 10 positions.</text>
+<g font-size="12">
+<rect x="40" y="75" width="120" height="40" fill="#ebf4ff" stroke="#2b6cb0"/><text x="100" y="100" text-anchor="middle">round 1</text>
+<rect x="160" y="75" width="120" height="40" fill="#ebf4ff" stroke="#2b6cb0"/><text x="220" y="100" text-anchor="middle">round 2</text>
+<rect x="280" y="75" width="120" height="40" fill="#fffaf0" stroke="#c05621" stroke-width="2.5"/><text x="340" y="95" text-anchor="middle">round 3</text><text x="340" y="109" text-anchor="middle" font-size="11">position X is here</text>
+<rect x="400" y="75" width="120" height="40" fill="#ebf4ff" stroke="#2b6cb0"/><text x="460" y="100" text-anchor="middle">round 4</text>
+<rect x="520" y="75" width="120" height="40" fill="#ebf4ff" stroke="#2b6cb0"/><text x="580" y="100" text-anchor="middle">round 5</text>
+<rect x="640" y="75" width="170" height="40" fill="#f0fff4" stroke="#2f855a"/><text x="725" y="100" text-anchor="middle">round 6: game ends</text>
+<line x1="300" y1="118" x2="260" y2="163" stroke="#c05621" stroke-width="2.5"/>
+<line x1="725" y1="118" x2="650" y2="163" stroke="#2f855a" stroke-width="2.5"/><text x="440" y="195" text-anchor="middle" font-size="11" fill="#4a5568">position X gets both labels; which one is used is set by --value-mode</text>
+</g>
+<rect x="40" y="165" width="370" height="105" rx="8" fill="#fffaf0" stroke="#c05621"/>
+<text x="225" y="187" text-anchor="middle" font-weight="bold" fill="#c05621">"round" target</text>
+<text x="52" y="211">score gap at the end of THIS round, squashed</text>
+<text x="52" y="229">to -1..+1: tanh(gap / 20).  Close to the move,</text>
+<text x="52" y="247">little luck in between → easy to learn.</text>
+<text x="52" y="265" font-size="11.5" fill="#4a5568">Same quantity the tree uses at a round's end.</text>
+<rect x="440" y="165" width="370" height="105" rx="8" fill="#f0fff4" stroke="#2f855a"/>
+<text x="625" y="187" text-anchor="middle" font-weight="bold" fill="#2f855a">"game" target</text>
+<text x="452" y="211">+1 if I won the whole game, -1 if I lost.</text>
+<text x="452" y="229">What we really care about, but rounds of</text>
+<text x="452" y="247">luck lie in between → very noisy signal.</text>
+<text x="452" y="265" font-size="11.5" fill="#4a5568">Alone it did not learn at all (2,000 games).</text>
+<rect x="40" y="290" width="770" height="95" rx="8" fill="#f7fafc" stroke="#4a5568"/>
+<text x="56" y="314" font-size="15"><tspan font-weight="bold">"mix" target</tspan><tspan> = (1 − λ) × round target + λ × game target     (λ is set by --value-lambda)</tspan></text>
+<text x="56" y="342">λ = 0.75: clearly worse  ·  λ = 0.5: learns  ·  <tspan font-weight="bold">λ = 0.25: best so far</tspan> (two seeds, about +30 to +50 rating)</text>
+<text x="56" y="366" font-size="12" fill="#4a5568">Trade-off: more round = cleaner but short-sighted (ignores how close the game is to 40); more game = right goal, noisier.</text>
+</svg>

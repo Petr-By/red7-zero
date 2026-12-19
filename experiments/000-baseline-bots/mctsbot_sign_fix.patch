@@ -1,0 +1,11 @@
+--- a/evaluation/bots.py	2026-02-25 22:13:23.578404665 +0000
++++ evaluation/bots.py	2026-10-12 19:36:35.482000357 +0000
+@@ -116,7 +116,7 @@
+                     if child.visit_count == 0:
+                         score = float('inf')
+                     else:
+-                        q = child.value()
++                        q = child.value() if child.state.current_player == node.state.current_player else -child.value()
+                         u = math.sqrt(2 * math.log(node.visit_count + 1) /
+                                       child.visit_count)
+                         score = q + u

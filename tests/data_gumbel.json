@@ -1,0 +1,4 @@
+{"five_step": {"comment": "A recorded full-rules position: after a violet 5 the 5's extra card is played; the opponent has no cards in hand, so every line is exact. Card id = (number - 1) * 7 + colour (violet 0 .. red 6).",
+ "hand": [11, 24, 7], "my_pal": [6, 18, 46, 0, 28, 35], "opp_pal": [33, 32, 36, 42], "top": 38,
+ "canvas_cards": [31, 29, 14, 25, 2, 30, 22, 47, 44, 41, 23, 40, 38], "piles_me": [48], "piles_opp": [19],
+ "scores": [7, 3], "opp_hand_n": 0, "deck": 21, "phase": 2, "trig": 0, "known_top": [], "actions_on": true}}

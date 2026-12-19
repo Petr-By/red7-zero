@@ -1,0 +1,11 @@
+{
+ "model": "current",
+ "positions": 538292,
+ "test_positions": 108521,
+ "uniform_ce": 0.7345842123031616,
+ "uniform_hit": 0.2269377092254692,
+ "best_ce": 0.7150635123252869,
+ "best_hit": 0.3006900792956027,
+ "best_epoch": 1,
+ "ce_gain_pct": 2.657380821821773
+}

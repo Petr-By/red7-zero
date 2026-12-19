@@ -1,0 +1,218 @@
+{
+  "roster": [
+    "random",
+    "greedy",
+    "fair:800:5:value",
+    "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4",
+    "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter1675.pt",
+    "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter975.pt"
+  ],
+  "games_base": 300,
+  "seed0": 0,
+  "seconds": 600.6,
+  "pairs": [
+    {
+      "a": "random",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter1675.pt",
+      "games": 300,
+      "wins_a": 13,
+      "win_rate_a": 0.043333333333333335,
+      "ci95": [
+        0.025496203603204263,
+        0.07271812912806098
+      ],
+      "seat0": 0.49,
+      "seconds": 1.8
+    },
+    {
+      "a": "random",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter975.pt",
+      "games": 300,
+      "wins_a": 23,
+      "win_rate_a": 0.07666666666666666,
+      "ci95": [
+        0.05162723750301175,
+        0.11241086656173778
+      ],
+      "seat0": 0.5233333333333333,
+      "seconds": 1.9
+    },
+    {
+      "a": "random",
+      "b": "greedy",
+      "games": 1500,
+      "wins_a": 632,
+      "win_rate_a": 0.42133333333333334,
+      "ci95": [
+        0.39657706702698187,
+        0.44649151147224303
+      ],
+      "seat0": 0.516,
+      "seconds": 7.2
+    },
+    {
+      "a": "greedy",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter1675.pt",
+      "games": 300,
+      "wins_a": 49,
+      "win_rate_a": 0.16333333333333333,
+      "ci95": [
+        0.12580582169498175,
+        0.2093740878368269
+      ],
+      "seat0": 0.49666666666666665,
+      "seconds": 2.7
+    },
+    {
+      "a": "greedy",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter975.pt",
+      "games": 300,
+      "wins_a": 52,
+      "win_rate_a": 0.17333333333333334,
+      "ci95": [
+        0.13469996727082598,
+        0.22022707366102798
+      ],
+      "seat0": 0.5,
+      "seconds": 2.5
+    },
+    {
+      "a": "random",
+      "b": "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4",
+      "games": 300,
+      "wins_a": 7,
+      "win_rate_a": 0.023333333333333334,
+      "ci95": [
+        0.01134751559829571,
+        0.04737255433287896
+      ],
+      "seat0": 0.49,
+      "seconds": 91.3
+    },
+    {
+      "a": "greedy",
+      "b": "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4",
+      "games": 300,
+      "wins_a": 17,
+      "win_rate_a": 0.056666666666666664,
+      "ci95": [
+        0.03567717591318777,
+        0.08886666535147117
+      ],
+      "seat0": 0.48333333333333334,
+      "seconds": 107.5
+    },
+    {
+      "a": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter1675.pt",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter975.pt",
+      "games": 300,
+      "wins_a": 157,
+      "win_rate_a": 0.5233333333333333,
+      "ci95": [
+        0.46687729355961566,
+        0.5791993463738232
+      ],
+      "seat0": 0.49666666666666665,
+      "seconds": 4.4
+    },
+    {
+      "a": "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter1675.pt",
+      "games": 300,
+      "wins_a": 206,
+      "win_rate_a": 0.6866666666666666,
+      "ci95": [
+        0.6320966534895827,
+        0.7365164659779293
+      ],
+      "seat0": 0.49333333333333335,
+      "seconds": 159.1
+    },
+    {
+      "a": "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter975.pt",
+      "games": 300,
+      "wins_a": 220,
+      "win_rate_a": 0.7333333333333333,
+      "ci95": [
+        0.6805715919237879,
+        0.7801948074106021
+      ],
+      "seat0": 0.54,
+      "seconds": 138.7
+    },
+    {
+      "a": "random",
+      "b": "fair:800:5:value",
+      "games": 300,
+      "wins_a": 7,
+      "win_rate_a": 0.023333333333333334,
+      "ci95": [
+        0.01134751559829571,
+        0.04737255433287896
+      ],
+      "seat0": 0.49666666666666665,
+      "seconds": 393.6
+    },
+    {
+      "a": "greedy",
+      "b": "fair:800:5:value",
+      "games": 300,
+      "wins_a": 19,
+      "win_rate_a": 0.06333333333333334,
+      "ci95": [
+        0.04091655604878176,
+        0.09679203948257407
+      ],
+      "seat0": 0.48333333333333334,
+      "seconds": 394.3
+    },
+    {
+      "a": "fair:800:5:value",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter1675.pt",
+      "games": 300,
+      "wins_a": 199,
+      "win_rate_a": 0.6633333333333333,
+      "ci95": [
+        0.6080909561297259,
+        0.7144455234043472
+      ],
+      "seat0": 0.48333333333333334,
+      "seconds": 523.9
+    },
+    {
+      "a": "fair:800:5:value",
+      "b": "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter975.pt",
+      "games": 300,
+      "wins_a": 205,
+      "win_rate_a": 0.6833333333333333,
+      "ci95": [
+        0.6286582253552765,
+        0.7333725169788871
+      ],
+      "seat0": 0.4633333333333333,
+      "seconds": 528.6
+    },
+    {
+      "a": "fair:800:5:value",
+      "b": "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4",
+      "games": 300,
+      "wins_a": 123,
+      "win_rate_a": 0.41,
+      "ci95": [
+        0.3558229870903305,
+        0.4664528303092618
+      ],
+      "seat0": 0.5033333333333333,
+      "seconds": 599.9
+    }
+  ],
+  "avg_win_rate": {
+    "random": 0.1176,
+    "greedy": 0.20706666666666668,
+    "fair:800:5:value": 0.734,
+    "az-honest:experiments/022-targets-3200/s3200k2_lam025/ckpt_iter120.pt:200:4": 0.786,
+    "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter1675.pt": 0.5933333333333334,
+    "ppo:experiments/026-ppo-baseline/run_seed0/ckpt_iter975.pt": 0.562
+  }
+}

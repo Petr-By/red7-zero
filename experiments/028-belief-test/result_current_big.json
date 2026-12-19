@@ -1,0 +1,121 @@
+{
+ "model": "current",
+ "train_positions": 751787,
+ "test_positions": 189251,
+ "log": [
+  {
+   "epoch": 1,
+   "n": 40000,
+   "ce_bits_model": 0.6368,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.012,
+   "topk_hit_model": 0.227,
+   "topk_hit_uniform": 0.1729,
+   "seconds": 37
+  },
+  {
+   "epoch": 2,
+   "n": 40000,
+   "ce_bits_model": 0.6356,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.0139,
+   "topk_hit_model": 0.2311,
+   "topk_hit_uniform": 0.1732,
+   "seconds": 72
+  },
+  {
+   "epoch": 3,
+   "n": 40000,
+   "ce_bits_model": 0.6352,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.0145,
+   "topk_hit_model": 0.2305,
+   "topk_hit_uniform": 0.1745,
+   "seconds": 108
+  },
+  {
+   "epoch": 4,
+   "n": 40000,
+   "ce_bits_model": 0.6353,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.0143,
+   "topk_hit_model": 0.2322,
+   "topk_hit_uniform": 0.1733,
+   "seconds": 142
+  },
+  {
+   "epoch": 5,
+   "n": 40000,
+   "ce_bits_model": 0.6354,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.0141,
+   "topk_hit_model": 0.2298,
+   "topk_hit_uniform": 0.1735,
+   "seconds": 178
+  },
+  {
+   "epoch": 6,
+   "n": 40000,
+   "ce_bits_model": 0.6361,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.0131,
+   "topk_hit_model": 0.2307,
+   "topk_hit_uniform": 0.172,
+   "seconds": 212
+  },
+  {
+   "epoch": 7,
+   "n": 40000,
+   "ce_bits_model": 0.6364,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.0126,
+   "topk_hit_model": 0.229,
+   "topk_hit_uniform": 0.1723,
+   "seconds": 246
+  },
+  {
+   "epoch": 8,
+   "n": 40000,
+   "ce_bits_model": 0.6372,
+   "ce_bits_uniform": 0.6445,
+   "ce_reduction": 0.0113,
+   "topk_hit_model": 0.2237,
+   "topk_hit_uniform": 0.1739,
+   "seconds": 280
+  }
+ ],
+ "final": {
+  "all": {
+   "n": 189251,
+   "ce_bits_model": 0.6353,
+   "ce_bits_uniform": 0.6453,
+   "ce_reduction": 0.0155,
+   "topk_hit_model": 0.2331,
+   "topk_hit_uniform": 0.1733
+  },
+  "move 0-1": {
+   "n": 39764,
+   "ce_bits_model": 0.7286,
+   "ce_bits_uniform": 0.7301,
+   "ce_reduction": 0.0021,
+   "topk_hit_model": 0.2225,
+   "topk_hit_uniform": 0.2081
+  },
+  "move 2-5": {
+   "n": 70262,
+   "ce_bits_model": 0.6829,
+   "ce_bits_uniform": 0.691,
+   "ce_reduction": 0.0117,
+   "topk_hit_model": 0.2422,
+   "topk_hit_uniform": 0.1901
+  },
+  "move 6+": {
+   "n": 79225,
+   "ce_bits_model": 0.5462,
+   "ce_bits_uniform": 0.5622,
+   "ce_reduction": 0.0285,
+   "topk_hit_model": 0.2305,
+   "topk_hit_uniform": 0.141
+  }
+ }
+}

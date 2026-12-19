@@ -1,0 +1,21 @@
+{
+  "a": "random",
+  "b": "random",
+  "games": 2000,
+  "action_rules": false,
+  "seed0": 0,
+  "win_rate_a": 0.464,
+  "ci95_a": [
+    0.44223327537239576,
+    0.48590475709484127
+  ],
+  "seat0_win_rate": 0.483,
+  "ci95_seat0": [
+    0.46115277346535083,
+    0.5049124085330666
+  ],
+  "avg_rounds": 5.765,
+  "avg_score_a": 31.7305,
+  "avg_score_b": 33.364,
+  "seconds": 6.9
+}
